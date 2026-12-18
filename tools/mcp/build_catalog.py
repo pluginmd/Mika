@@ -368,6 +368,8 @@ SERVICES = [
     remote("airtable", "Airtable", "docs", "https://mcp.airtable.com/mcp", "https://support.airtable.com/docs/using-the-airtable-mcp-server", "docs"),
     remote("coda", "Coda", "docs", "https://coda.io/apis/mcp", "https://coda.io/developers", "docs"),
     remote("readwise", "Readwise", "docs", "https://mcp2.readwise.io/mcp", "https://readwise.io/mcp", "docs"),
+    remote("health-vietnam", "Health Vietnam", "docs", "https://healthvietnam.com/mcp",
+           "https://github.com/healthvietnam/healthvietnam.com", "docs", auth="none"),
     remote("todoist", "Todoist", "tasks", "https://ai.todoist.net/mcp", "https://developer.todoist.com", "tasks"),
 
     # tasks & project tracking

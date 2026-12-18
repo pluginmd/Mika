@@ -1716,6 +1716,32 @@
    "endpoint": "https://mcp2.readwise.io/mcp"
   },
   {
+   "id": "health-vietnam",
+   "name": "Health Vietnam",
+   "summary": {
+    "en": "Notes, documents and wikis",
+    "zh": "笔记、文档与维基",
+    "zh-Hant": "筆記、文件與維基",
+    "ar": "الملاحظات والمستندات والويكي",
+    "fa": "یادداشت‌ها، اسناد و ویکی‌ها",
+    "ja": "ノート・文書・Wiki",
+    "ko": "메모, 문서 및 위키",
+    "es": "Notas, documentos y wikis",
+    "pt": "Notas, documentos e wikis",
+    "ru": "Заметки, документы и вики",
+    "id": "Catatan, dokumen, dan wiki",
+    "tr": "Notlar, belgeler ve wikiler",
+    "vi": "Ghi chú, tài liệu và wiki",
+    "ug": "خاتىرە، ھۆججەت ۋە ۋىكى",
+    "ug-Latn": "Xatire, höjjet we wiki"
+   },
+   "category": "docs",
+   "transport": "streamable-http",
+   "auth": "none",
+   "officialSource": "https://github.com/healthvietnam/healthvietnam.com",
+   "endpoint": "https://healthvietnam.com/mcp"
+  },
+  {
    "id": "todoist",
    "name": "Todoist",
    "summary": {
